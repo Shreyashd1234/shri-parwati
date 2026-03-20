@@ -214,10 +214,14 @@ const Index = () => (
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((s, i) => (
             <ScrollReveal key={s.title} delay={i * 0.08}>
-              <div className="border border-primary-foreground/10 rounded-lg p-6 hover:bg-primary-foreground/5 transition-colors duration-400">
-                <s.icon className="w-8 h-8 text-accent mb-4" />
-                <h3 className="text-lg font-semibold text-primary-foreground mb-2">{s.title}</h3>
-                <p className="text-sm text-primary-foreground/70 leading-relaxed">{s.desc}</p>
+              <div className="group rounded-xl overflow-hidden border border-primary-foreground/10 hover:border-primary-foreground/20 transition-all duration-500">
+                <div className="overflow-hidden h-48">
+                  <img src={s.image} alt={s.alt} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+                </div>
+                <div className="p-6">
+                  <h3 className="text-lg font-semibold text-primary-foreground mb-2">{s.title}</h3>
+                  <p className="text-sm text-primary-foreground/70 leading-relaxed">{s.desc}</p>
+                </div>
               </div>
             </ScrollReveal>
           ))}
