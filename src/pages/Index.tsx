@@ -169,19 +169,28 @@ const Index = () => (
     </section>
 
     {/* Why Choose Us */}
-    <section className="section-padding">
-      <div className="container mx-auto px-4">
-        <ScrollReveal className="text-center mb-12">
-          <p className="text-accent text-sm font-semibold uppercase tracking-[0.2em] mb-3">Our Strengths</p>
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground">Why Choose Us</h2>
+    <section className="section-padding-lg bg-cream">
+      <div className="container mx-auto px-4 max-w-6xl">
+        <ScrollReveal className="text-center mb-16">
+          <p className="text-accent text-xs font-semibold uppercase tracking-[0.25em] mb-4">Why Clients Trust Us</p>
+          <h2 className="text-3xl md:text-[2.75rem] font-display font-bold text-foreground leading-[1.15] tracking-tight">
+            Built on Quality.<br className="hidden md:block" /> Grounded in Trust.
+          </h2>
+          <p className="text-muted-foreground mt-4 max-w-lg mx-auto text-[0.95rem] leading-relaxed">
+            What sets us apart is not just what we build — it's how we build it.
+          </p>
         </ScrollReveal>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {whyUs.map((item, i) => (
             <ScrollReveal key={item.title} delay={i * 0.08}>
-              <div className="bg-card rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-500">
-                <item.icon className="w-8 h-8 text-accent mb-4" />
-                <h3 className="text-lg font-semibold text-foreground mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+              <div className="group bg-card rounded-xl p-8 border border-border/60 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.08),0_1px_4px_rgba(0,0,0,0.04)] transition-all duration-500 h-full flex flex-col">
+                <div className="w-12 h-12 rounded-lg bg-accent/8 border border-accent/15 flex items-center justify-center mb-6 group-hover:bg-accent/12 transition-colors duration-500">
+                  <svg className="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round">
+                    <path d={item.iconPath} />
+                  </svg>
+                </div>
+                <h3 className="text-[1.05rem] font-semibold text-foreground mb-2.5 tracking-tight">{item.title}</h3>
+                <p className="text-[0.85rem] text-muted-foreground leading-[1.7] flex-1">{item.desc}</p>
               </div>
             </ScrollReveal>
           ))}
