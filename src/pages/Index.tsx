@@ -21,12 +21,12 @@ const trustPoints = [
 ];
 
 const whyUs = [
-  { icon: CheckCircle, title: "Quality Materials", desc: "We use only tested, certified materials from trusted suppliers to ensure lasting construction." },
-  { icon: ClipboardCheck, title: "Planned Construction", desc: "Every project follows a structured plan with clear milestones and regular progress updates." },
-  { icon: Handshake, title: "Transparent Communication", desc: "Open, honest communication at every stage — no hidden costs, no surprises." },
-  { icon: Key, title: "Timely Delivery Focus", desc: "We understand the importance of deadlines and work diligently to deliver on schedule." },
-  { icon: Star, title: "Strong Local Reputation", desc: "Known and trusted in Belagavi for genuine service and quality workmanship." },
-  { icon: Compass, title: "Practical Design", desc: "Our designs prioritise livability, ventilation, and efficient space utilisation." },
+  { title: "Quality Materials", desc: "Every project uses tested, certified materials sourced from trusted suppliers — built to stand the test of time.", iconPath: "M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01" },
+  { title: "Structured Planning", desc: "Clear timelines, defined milestones, and a disciplined process from foundation to finishing.", iconPath: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2M9 14l2 2 4-4" },
+  { title: "Honest Dealings", desc: "Transparent communication at every stage — no hidden costs, no surprises, just straightforward service.", iconPath: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" },
+  { title: "On-Time Delivery", desc: "We respect your timelines. Disciplined scheduling and proactive management keep projects on track.", iconPath: "M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2" },
+  { title: "Local Trust", desc: "A growing reputation in Belagavi built on genuine service, quality work, and word-of-mouth referrals.", iconPath: "M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" },
+  { title: "Practical Design", desc: "Layouts designed for real living — natural ventilation, efficient space use, and everyday comfort.", iconPath: "M2 20h20M5 20V9l7-5 7 5v11M10 20v-4a2 2 0 014 0v4" },
 ];
 
 const services = [
