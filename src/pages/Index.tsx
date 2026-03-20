@@ -36,12 +36,12 @@ const whyUs = [
 ];
 
 const services = [
-  { icon: Home, title: "Residential Construction", desc: "Custom homes and apartments built with quality and care." },
-  { icon: Store, title: "Commercial Development", desc: "Retail, office, and mixed-use commercial spaces." },
-  { icon: Building2, title: "Apartment Projects", desc: "Multi-storey residential projects with modern amenities." },
-  { icon: Users, title: "Joint Development", desc: "Partnership opportunities for landowners seeking development." },
-  { icon: HardHat, title: "Construction Execution", desc: "End-to-end project planning and construction management." },
-  { icon: Briefcase, title: "Property Consultation", desc: "Expert guidance on real estate investment and development." },
+  { image: serviceResidential, title: "Residential Construction", desc: "Custom homes and apartments built with quality and care.", alt: "Residential construction in Belagavi" },
+  { image: serviceCommercial, title: "Commercial Development", desc: "Retail, office, and mixed-use commercial spaces.", alt: "Commercial building development" },
+  { image: serviceApartments, title: "Apartment Projects", desc: "Multi-storey residential projects with modern amenities.", alt: "Apartment complex project" },
+  { image: serviceJointDev, title: "Joint Development", desc: "Partnership opportunities for landowners seeking development.", alt: "Joint development construction site" },
+  { image: servicePlanning, title: "Construction Execution", desc: "End-to-end project planning and construction management.", alt: "Construction planning and execution" },
+  { image: serviceConsultation, title: "Property Consultation", desc: "Expert guidance on real estate investment and development.", alt: "Property consultation meeting" },
 ];
 
 const process = [
