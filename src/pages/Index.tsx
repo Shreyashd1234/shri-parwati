@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, Home, Store, Users, Briefcase, HardHat, Star, Phone, Mail } from "lucide-react";
+import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, Star, Phone, Mail } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEOHead from "@/components/shared/SEOHead";
 import ScrollReveal from "@/components/shared/ScrollReveal";
@@ -11,6 +11,12 @@ import { projects } from "@/data/projects";
 import { testimonials } from "@/data/testimonials";
 import heroImg from "@/assets/hero-building.jpg";
 import aboutImg from "@/assets/about-office.jpg";
+import serviceResidential from "@/assets/service-residential.jpg";
+import serviceCommercial from "@/assets/service-commercial.jpg";
+import serviceApartments from "@/assets/service-apartments.jpg";
+import serviceJointDev from "@/assets/service-joint-dev.jpg";
+import servicePlanning from "@/assets/service-planning.jpg";
+import serviceConsultation from "@/assets/service-consultation.jpg";
 
 const trustPoints = [
   { icon: Shield, label: "Trusted Local Builder" },
@@ -30,12 +36,12 @@ const whyUs = [
 ];
 
 const services = [
-  { icon: Home, title: "Residential Construction", desc: "Custom homes and apartments built with quality and care." },
-  { icon: Store, title: "Commercial Development", desc: "Retail, office, and mixed-use commercial spaces." },
-  { icon: Building2, title: "Apartment Projects", desc: "Multi-storey residential projects with modern amenities." },
-  { icon: Users, title: "Joint Development", desc: "Partnership opportunities for landowners seeking development." },
-  { icon: HardHat, title: "Construction Execution", desc: "End-to-end project planning and construction management." },
-  { icon: Briefcase, title: "Property Consultation", desc: "Expert guidance on real estate investment and development." },
+  { image: serviceResidential, title: "Residential Construction", desc: "Custom homes and apartments built with quality and care.", alt: "Residential construction in Belagavi" },
+  { image: serviceCommercial, title: "Commercial Development", desc: "Retail, office, and mixed-use commercial spaces.", alt: "Commercial building development" },
+  { image: serviceApartments, title: "Apartment Projects", desc: "Multi-storey residential projects with modern amenities.", alt: "Apartment complex project" },
+  { image: serviceJointDev, title: "Joint Development", desc: "Partnership opportunities for landowners seeking development.", alt: "Joint development construction site" },
+  { image: servicePlanning, title: "Construction Execution", desc: "End-to-end project planning and construction management.", alt: "Construction planning and execution" },
+  { image: serviceConsultation, title: "Property Consultation", desc: "Expert guidance on real estate investment and development.", alt: "Property consultation meeting" },
 ];
 
 const process = [
@@ -208,10 +214,14 @@ const Index = () => (
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((s, i) => (
             <ScrollReveal key={s.title} delay={i * 0.08}>
-              <div className="border border-primary-foreground/10 rounded-lg p-6 hover:bg-primary-foreground/5 transition-colors duration-400">
-                <s.icon className="w-8 h-8 text-accent mb-4" />
-                <h3 className="text-lg font-semibold text-primary-foreground mb-2">{s.title}</h3>
-                <p className="text-sm text-primary-foreground/70 leading-relaxed">{s.desc}</p>
+              <div className="group rounded-xl overflow-hidden border border-primary-foreground/10 hover:border-primary-foreground/20 transition-all duration-500">
+                <div className="overflow-hidden h-48">
+                  <img src={s.image} alt={s.alt} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+                </div>
+                <div className="p-6">
+                  <h3 className="text-lg font-semibold text-primary-foreground mb-2">{s.title}</h3>
+                  <p className="text-sm text-primary-foreground/70 leading-relaxed">{s.desc}</p>
+                </div>
               </div>
             </ScrollReveal>
           ))}
