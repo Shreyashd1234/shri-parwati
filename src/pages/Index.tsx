@@ -11,6 +11,12 @@ import { projects } from "@/data/projects";
 import { testimonials } from "@/data/testimonials";
 import heroImg from "@/assets/hero-building.jpg";
 import aboutImg from "@/assets/about-office.jpg";
+import serviceResidential from "@/assets/service-residential.jpg";
+import serviceCommercial from "@/assets/service-commercial.jpg";
+import serviceApartments from "@/assets/service-apartments.jpg";
+import serviceJointDev from "@/assets/service-joint-dev.jpg";
+import servicePlanning from "@/assets/service-planning.jpg";
+import serviceConsultation from "@/assets/service-consultation.jpg";
 
 const trustPoints = [
   { icon: Shield, label: "Trusted Local Builder" },
