@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, CheckCircle, Home, Store, Users, Briefcase, Compass, ClipboardCheck, HardHat, Key, Star, Phone, Mail } from "lucide-react";
+import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, Home, Store, Users, Briefcase, HardHat, Star, Phone, Mail } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEOHead from "@/components/shared/SEOHead";
 import ScrollReveal from "@/components/shared/ScrollReveal";
@@ -21,12 +21,12 @@ const trustPoints = [
 ];
 
 const whyUs = [
-  { icon: CheckCircle, title: "Quality Materials", desc: "We use only tested, certified materials from trusted suppliers to ensure lasting construction." },
-  { icon: ClipboardCheck, title: "Planned Construction", desc: "Every project follows a structured plan with clear milestones and regular progress updates." },
-  { icon: Handshake, title: "Transparent Communication", desc: "Open, honest communication at every stage — no hidden costs, no surprises." },
-  { icon: Key, title: "Timely Delivery Focus", desc: "We understand the importance of deadlines and work diligently to deliver on schedule." },
-  { icon: Star, title: "Strong Local Reputation", desc: "Known and trusted in Belagavi for genuine service and quality workmanship." },
-  { icon: Compass, title: "Practical Design", desc: "Our designs prioritise livability, ventilation, and efficient space utilisation." },
+  { title: "Quality Materials", desc: "Every project uses tested, certified materials sourced from trusted suppliers — built to stand the test of time.", iconPath: "M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01" },
+  { title: "Structured Planning", desc: "Clear timelines, defined milestones, and a disciplined process from foundation to finishing.", iconPath: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2M9 14l2 2 4-4" },
+  { title: "Honest Dealings", desc: "Transparent communication at every stage — no hidden costs, no surprises, just straightforward service.", iconPath: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" },
+  { title: "On-Time Delivery", desc: "We respect your timelines. Disciplined scheduling and proactive management keep projects on track.", iconPath: "M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2" },
+  { title: "Local Trust", desc: "A growing reputation in Belagavi built on genuine service, quality work, and word-of-mouth referrals.", iconPath: "M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" },
+  { title: "Practical Design", desc: "Layouts designed for real living — natural ventilation, efficient space use, and everyday comfort.", iconPath: "M2 20h20M5 20V9l7-5 7 5v11M10 20v-4a2 2 0 014 0v4" },
 ];
 
 const services = [
@@ -169,19 +169,28 @@ const Index = () => (
     </section>
 
     {/* Why Choose Us */}
-    <section className="section-padding">
-      <div className="container mx-auto px-4">
-        <ScrollReveal className="text-center mb-12">
-          <p className="text-accent text-sm font-semibold uppercase tracking-[0.2em] mb-3">Our Strengths</p>
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground">Why Choose Us</h2>
+    <section className="section-padding-lg bg-cream">
+      <div className="container mx-auto px-4 max-w-6xl">
+        <ScrollReveal className="text-center mb-16">
+          <p className="text-accent text-xs font-semibold uppercase tracking-[0.25em] mb-4">Why Clients Trust Us</p>
+          <h2 className="text-3xl md:text-[2.75rem] font-display font-bold text-foreground leading-[1.15] tracking-tight">
+            Built on Quality.<br className="hidden md:block" /> Grounded in Trust.
+          </h2>
+          <p className="text-muted-foreground mt-4 max-w-lg mx-auto text-[0.95rem] leading-relaxed">
+            What sets us apart is not just what we build — it's how we build it.
+          </p>
         </ScrollReveal>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {whyUs.map((item, i) => (
             <ScrollReveal key={item.title} delay={i * 0.08}>
-              <div className="bg-card rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-500">
-                <item.icon className="w-8 h-8 text-accent mb-4" />
-                <h3 className="text-lg font-semibold text-foreground mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+              <div className="group bg-card rounded-xl p-8 border border-border/60 shadow-[0_1px_3px_rgba(0,0,0,0.04),0_4px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.08),0_1px_4px_rgba(0,0,0,0.04)] transition-all duration-500 h-full flex flex-col">
+                <div className="w-12 h-12 rounded-lg bg-accent/8 border border-accent/15 flex items-center justify-center mb-6 group-hover:bg-accent/12 transition-colors duration-500">
+                  <svg className="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round">
+                    <path d={item.iconPath} />
+                  </svg>
+                </div>
+                <h3 className="text-[1.05rem] font-semibold text-foreground mb-2.5 tracking-tight">{item.title}</h3>
+                <p className="text-[0.85rem] text-muted-foreground leading-[1.7] flex-1">{item.desc}</p>
               </div>
             </ScrollReveal>
           ))}
