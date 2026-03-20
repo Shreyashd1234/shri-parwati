@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, CheckCircle, Home, Store, Users, Briefcase, Compass, ClipboardCheck, HardHat, Key, Star, Phone, Mail } from "lucide-react";
+import { ChevronDown, Shield, Gem, Building2, MapPin, Handshake, Home, Store, Users, Briefcase, HardHat, Star, Phone, Mail } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEOHead from "@/components/shared/SEOHead";
 import ScrollReveal from "@/components/shared/ScrollReveal";
